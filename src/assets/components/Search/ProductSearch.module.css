@@ -1,0 +1,266 @@
+.searchSection {
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.searchContainer {
+    display: flex;
+    position: relative;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.searchInput {
+    display: flex;
+    width: 100%;
+    padding: 15px 50px 15px 20px;
+    border: 2px solid #e0e0e0;
+    border-radius: 25px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background: whitesmoke;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    color: black;
+}
+
+.searchInput:focus {
+    outline: none;
+    border-color: #000000;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.2);
+}
+
+.searchInput::placeholder {
+    color: gray;
+}
+
+.searchIcon {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.2rem;
+    color: #666;
+    pointer-events: none;
+}
+
+.clearButton {
+    position: absolute;
+    right: 50px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: #999;
+    cursor: pointer;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.clearButton:hover {
+    background: #f0f0f0;
+    color: #666;
+}
+
+.searchDropdown {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    margin-top: 10px;
+    z-index: 1000;
+    overflow: hidden;
+}
+
+.dropdownHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.dropdownTitle {
+    font-weight: 600;
+    color: #333;
+    font-size: 1rem;
+}
+
+.closeButton {
+    background: none;
+    border: none;
+    color: #666;
+    cursor: pointer;
+    font-size: 0.9rem;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.closeButton:hover {
+    background: #f0f0f0;
+    color: #333;
+}
+
+.popularSearches {
+    padding: 10px 0;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.popularSearchItem {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    background: none;
+    width: 100%;
+    text-align: left;
+}
+
+.popularSearchItem:hover {
+    background: #f8f9fa;
+}
+
+.searchBullet {
+    color: #667eea;
+    font-size: 1.2rem;
+    margin-right: 12px;
+    flex-shrink: 0;
+}
+
+.searchText {
+    color: #333;
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+.tgChannel {
+    padding: 15px 20px;
+    border-top: 1px solid #f0f0f0;
+    text-align: center;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.searchResults {
+    text-align: center;
+    margin-top: 10px;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.popularSearches::-webkit-scrollbar {
+    width: 6px;
+}
+
+.popularSearches::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+}
+
+.popularSearches::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 3px;
+}
+
+.popularSearches::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+/* Адаптивность для поиска */
+@media (max-width: 768px) {
+    .searchContainer {
+        max-width: 90%;
+        margin: 0 auto;
+    }
+    
+    .searchInput {
+        padding: 12px 45px 12px 15px;
+        font-size: 0.9rem;
+    }
+    
+    .searchIcon {
+        right: 15px;
+        font-size: 1.1rem;
+    }
+    
+    .clearButton {
+        right: 40px;
+        font-size: 1.3rem;
+        width: 25px;
+        height: 25px;
+    }
+    
+    .searchDropdown {
+        width: 95%;
+        border-radius: 12px;
+    }
+    
+    .dropdownHeader {
+        padding: 12px 15px;
+    }
+    
+    .popularSearchItem {
+        padding: 10px 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .searchSection {
+        margin-bottom: 20px;
+    }
+    
+    .searchContainer {
+        max-width: 95%;
+    }
+    
+    .searchInput {
+        padding: 10px 40px 10px 12px;
+        font-size: 0.85rem;
+        border-radius: 20px;
+    }
+    
+    .searchIcon {
+        right: 12px;
+        font-size: 1rem;
+    }
+    
+    .clearButton {
+        right: 35px;
+        font-size: 1.2rem;
+    }
+    
+    .dropdownHeader {
+        padding: 10px 12px;
+    }
+    
+    .dropdownTitle {
+        font-size: 0.9rem;
+    }
+    
+    .popularSearchItem {
+        padding: 8px 12px;
+    }
+    
+    .searchText {
+        font-size: 0.85rem;
+    }
+    
+    .tgChannel {
+        padding: 12px 15px;
+        font-size: 0.8rem;
+    }
+}
